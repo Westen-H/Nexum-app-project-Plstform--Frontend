@@ -1,0 +1,236 @@
+/* ====== CONTENEDOR GENERAL ====== */
+.project-edit {
+  min-height: 100vh;
+  padding: 1.5rem;
+  background: #f5f7fa;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  animation: fadeIn 0.3s ease;
+}
+
+/* Animación suave */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ====== TÍTULO ====== */
+.project-edit__title {
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+/* ====== FORMULARIO ====== */
+.project-edit__form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+  max-width: 600px;
+}
+
+/* ====== CAMPOS ====== */
+.project-edit__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.project-edit__label {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.project-edit__input,
+.project-edit__textarea {
+  padding: 0.85rem 1rem;
+  border-radius: 10px;
+  border: 1px solid #cfd6e0;
+  font-size: 1rem;
+  background: #fff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project-edit__input:focus,
+.project-edit__textarea:focus {
+  border-color: #0066ff;
+  box-shadow: 0 0 0 3px rgba(0, 102, 255, 0.12);
+  outline: none;
+}
+
+.project-edit__textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* ====== BOTÓN ====== */
+.project-edit__submit {
+  margin-top: 0.5rem;
+  padding: 0.9rem;
+  border-radius: 12px;
+  border: none;
+  background: #0066ff;
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.project-edit__submit:hover {
+  background: #0053d6;
+}
+
+/* ====== ESTADOS ====== */
+.project-edit__loading {
+  padding: 2rem;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+/* ====== ACCIONES ====== */
+.project-edit__actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+/* ====== BOTÓN CANCELAR ====== */
+.project-edit__cancel {
+  flex: 1;
+  padding: 0.9rem 1rem;
+  border-radius: 12px;
+  border: 1px solid #d0d5dd;
+  background: #ffffff;
+  color: #344054;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.project-edit__cancel:hover {
+  background: #f5f7fa;
+  border-color: #c2c8d0;
+}
+
+.project-edit__cancel:active {
+  background: #eef1f5;
+}
+
+/* ====== BOTÓN GUARDAR ====== */
+.project-edit__submit {
+  flex: 1;
+  padding: 0.9rem 1rem;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(180deg, #2f80ed 0%, #2563eb 100%);
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.25);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.project-edit__submit:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(37, 99, 235, 0.35);
+}
+
+.project-edit__submit:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+}
+/* ====== ACCIONES ====== */
+.project-edit__actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+/* ====== BOTÓN CANCELAR ====== */
+.project-edit__cancel {
+  flex: 1;
+  padding: 0.45rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid #d0d5dd;
+  background: transparent;
+  color: #475467;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.project-edit__cancel:hover {
+  background: #f2f4f7;
+}
+
+/* ====== BOTÓN GUARDAR ====== */
+.project-edit__submit {
+  flex: 1;
+  padding: 0.45rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid #2563eb;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.project-edit__submit:hover {
+  background: #1e4fd6;
+  border-color: #1e4fd6;
+}
+
+
+/* ====== BOTÓN BASE (AMBOS) ====== */
+.project-edit__button {
+  flex: 1;
+  height: 36px;
+  padding: 0 0.75rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  cursor: pointer;
+  background: transparent;
+}
+
+/* ====== CANCELAR ====== */
+.project-edit__button--cancel {
+  border: 1px solid #d0d5dd;
+  color: #475467;
+}
+
+.project-edit__button--cancel:hover {
+  background: #f2f4f7;
+}
+
+/* ====== GUARDAR ====== */
+.project-edit__button--submit {
+  border: 1px solid #2563eb;
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.project-edit__button--submit:hover {
+  background: #1e4fd6;
+  border-color: #1e4fd6;
+}
+
+/* ====== ESTADOS ====== */
+.project-edit__loading {
+  padding: 1.5rem;
+  font-size: 0.9rem;
+}

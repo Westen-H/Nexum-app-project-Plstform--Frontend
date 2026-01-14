@@ -1,0 +1,81 @@
+/* ====== ESTILOS BASE DEL DASHBOARD ====== */
+.dashboard-home {
+  min-height: 100vh;
+  padding: 2rem;
+  background: #f5f7fa;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  animation: fadeIn 0.4s ease;
+}
+
+/* Animación suave de entrada */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ====== TÍTULO PRINCIPAL ====== */
+.dashboard-home__title {
+  font-size: clamp(1.8rem, 4vw, 2.4rem);
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-bottom: 0.5rem;
+}
+
+/* ====== MENSAJE DE BIENVENIDA ====== */
+.dashboard-home__welcome {
+  font-size: clamp(1.1rem, 2.5vw, 1.3rem);
+  color: #333;
+  background: white;
+  padding: 1rem 1.2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+  border-left: 4px solid #0066ff;
+  animation: slideIn 0.4s ease;
+}
+
+/* Animación lateral */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ====== SUBTÍTULO ====== */
+.dashboard-home__subtitle {
+  font-size: 1.1rem;
+  color: #555;
+  margin-top: 0.5rem;
+}
+
+/* ====== TARJETA DE CONTENIDO (OPCIONAL) ====== */
+.dashboard-home__card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 14px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  margin-top: 1rem;
+}
+
+/* ====== RESPONSIVE ====== */
+@media (min-width: 768px) {
+  .dashboard-home {
+    padding: 3rem 4rem;
+  }
+
+  .dashboard-home__card {
+    max-width: 600px;
+  }
+}

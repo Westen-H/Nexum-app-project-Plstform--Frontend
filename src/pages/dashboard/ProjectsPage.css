@@ -1,0 +1,81 @@
+/* ====== CONTENEDOR GENERAL ====== */
+.projects-page {
+  min-height: 100vh;
+  padding: 2rem;
+  background: #f5f7fa;
+  animation: fadeIn 0.4s ease;
+}
+
+/* Animación suave */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ====== TÍTULO ====== */
+.projects-page__title {
+  font-size: clamp(1.8rem, 4vw, 2.4rem);
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  color: #1a1a1a;
+}
+
+/* ====== ESTADOS ====== */
+.projects-page__loading {
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.projects-page__error {
+  color: #d60000;
+  background: #ffe5e5;
+  padding: 0.8rem;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.projects-page__empty {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+/* ====== LISTA ====== */
+.projects-page__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.projects-page__item {
+  background: white;
+  padding: 1rem 1.2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.projects-page__item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* ====== ENLACES ====== */
+.projects-page__link {
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #0066ff;
+}
+
+.projects-page__link:hover {
+  text-decoration: underline;
+}

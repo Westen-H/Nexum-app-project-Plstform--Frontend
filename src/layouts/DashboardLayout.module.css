@@ -1,0 +1,14 @@
+.dashboard-content {
+  position: relative;
+  height: 100vh;      /* El área privada ocupa toda la pantalla */
+  overflow: hidden;   /* Evita scroll del padre */
+  padding: 0;         /* Quita márgenes que rompen el chat */
+}
+
+.dashboard-content {
+  position: relative;
+  height: calc(100vh - 60px); /* resta header y bottom nav si existe */
+  overflow: hidden; /* evita scroll del padre */
+  padding: 0; /* importante */
+}
+

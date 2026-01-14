@@ -1,0 +1,17 @@
+.kanban-column {
+  min-width: 260px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.kanban-column__title {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.kanban-column__tasks {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}

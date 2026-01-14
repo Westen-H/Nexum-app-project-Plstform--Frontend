@@ -1,0 +1,84 @@
+/* ====== CONTENEDOR GENERAL ====== */
+.create-project {
+  min-height: 100vh;
+  padding: 2rem;
+  background: #f5f7fa;
+  animation: fadeIn 0.4s ease;
+}
+
+/* Animación suave */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ====== TÍTULO ====== */
+.create-project__title {
+  font-size: clamp(1.8rem, 4vw, 2.4rem);
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  color: #1a1a1a;
+}
+
+/* ====== ERROR ====== */
+.create-project__error {
+  background: #ffe5e5;
+  color: #d60000;
+  padding: 0.8rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+/* ====== FORMULARIO ====== */
+.create-project__form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 600px;
+}
+
+/* ====== CAMPOS ====== */
+.create-project__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.create-project__label {
+  font-weight: 600;
+  color: #333;
+}
+
+.create-project__input,
+.create-project__textarea {
+  padding: 0.9rem 1rem;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  background: white;
+  transition: border-color 0.2s ease;
+}
+
+.create-project__input:focus,
+.create-project__textarea:focus {
+  border-color: #0066ff;
+  outline: none;
+}
+
+.create-project__textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* ====== BOTÓN ====== */
+.create-project__submit {
+  margin-top: 0.5rem;
+  width: 100%;
+}

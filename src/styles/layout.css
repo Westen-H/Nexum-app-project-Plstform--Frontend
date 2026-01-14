@@ -1,0 +1,232 @@
+/* Layout dashboard */
+
+.dashboard-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.dashboard-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+@media (min-width: 768px) {
+  .dashboard-body {
+    flex-direction: row;
+  }
+}
+
+.dashboard-sidebar {
+  width: 100%;
+  background: var(--color-surface-2);
+  border-bottom: 1px solid var(--color-border);
+  padding: var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .dashboard-sidebar {
+    width: var(--sidebar-width);
+    border-bottom: none;
+    border-right: 1px solid var(--color-border);
+    min-height: 100%;
+  }
+}
+
+.dashboard-content {
+  flex: 1;
+  padding: var(--space-6);
+}
+
+/* Links sidebar */
+.dashboard-sidebar nav ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.nav-link {
+  display: block;
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+
+  color: var(--color-text-muted);
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid transparent;
+}
+
+.nav-link:hover {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--color-text);
+}
+
+.nav-link.active {
+  background: rgba(79, 140, 255, 0.14);
+  border: 1px solid rgba(79, 140, 255, 0.35);
+  color: var(--color-text);
+}
+
+/* ===============================
+   Brand (logo + nombre)
+   =============================== */
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-6);
+}
+
+.brand-logo {
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+
+  display: grid;
+  place-items: center;
+
+  background: var(--color-primary);
+  color: white;
+  font-weight: 800;
+  font-size: 1.05rem;
+
+  box-shadow: var(--shadow-sm);
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.brand-title {
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.brand-subtitle {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+/* ===============================
+   Responsive helpers
+   =============================== */
+
+.only-mobile {
+  display: block;
+}
+
+.only-desktop {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .only-mobile {
+    display: none;
+  }
+
+  .only-desktop {
+    display: block;
+  }
+}
+
+/* ===============================
+   Bottom Navigation (Mobile First)
+   =============================== */
+
+.bottom-nav {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-2);
+
+  padding: var(--space-3);
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+}
+
+.bottom-link {
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+
+  background: rgba(0, 0, 0, 0.03);
+  color: var(--color-text-muted);
+  text-align: center;
+  font-size: var(--text-sm);
+}
+
+.bottom-link.active {
+  background: rgba(37, 99, 235, 0.12);
+  color: var(--color-text);
+  border: 1px solid rgba(37, 99, 235, 0.25);
+}
+
+/* Evitar que el contenido quede tapado por el bottom nav */
+@media (max-width: 767px) {
+  .dashboard-content {
+    padding-bottom: 88px;
+  }
+}
+
+/* ===============================
+   More Menu (sheet / modal)
+   =============================== */
+
+.more-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.35);
+  display: flex;
+  align-items: flex-end;
+}
+
+.more-menu {
+  width: 100%;
+  background: var(--color-surface);
+  border-top-left-radius: 18px;
+  border-top-right-radius: 18px;
+  border: 1px solid var(--color-border);
+  padding: var(--space-6);
+}
+
+.more-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-4);
+}
+
+.more-close {
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-md);
+  background: rgba(0, 0, 0, 0.04);
+}
+
+.more-links {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.more-link {
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: rgba(0, 0, 0, 0.02);
+  color: var(--color-text);
+}
+
+.more-logout {
+  width: 100%;
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  background: rgba(220, 38, 38, 0.10);
+  border: 1px solid rgba(220, 38, 38, 0.25);
+  color: var(--color-text);
+}

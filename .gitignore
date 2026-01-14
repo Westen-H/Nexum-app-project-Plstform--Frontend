@@ -1,0 +1,89 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+.env
+
+node_modules
+
+dist
+
+.vite
+
+.yarn/cache
+
+# ===============================
+# 🔐 Environment variables
+# ===============================
+.env
+.env/
+.env.*
+!.env.example
+
+# ===============================
+# 📦 Dependencies
+# ===============================
+node_modules/
+
+# ===============================
+# ⚡ Build output (Vite / React)
+# ===============================
+dist/
+build/
+
+# ===============================
+# ⚙️ Vite / tooling cache
+# ===============================
+.vite/
+
+# ===============================
+# 🧶 Yarn Berry cache
+# ===============================
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# ===============================
+# 📜 Logs
+# ===============================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===============================
+# 🧑‍💻 Editor / OS
+# ===============================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ===============================
+# 📝 Notas personales / locales
+# ===============================
+notas.md/
+todo.md/
+notas.md
+todo.md

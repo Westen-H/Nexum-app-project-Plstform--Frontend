@@ -1,0 +1,101 @@
+/* ====== CONTENEDOR GENERAL ====== */
+.project-detail {
+  min-height: 100vh;
+  padding: 2rem;
+  background: #f5f7fa;
+  animation: fadeIn 0.4s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+/* Animación suave */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ====== TÍTULO ====== */
+.project-detail__title {
+  font-size: clamp(1.8rem, 4vw, 2.4rem);
+  font-weight: 800;
+  color: #1a1a1a;
+}
+
+/* ====== DESCRIPCIÓN ====== */
+.project-detail__description {
+  font-size: 1.1rem;
+  color: #444;
+  background: white;
+  padding: 1rem 1.2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+  border-left: 4px solid #0066ff;
+}
+
+/* ====== EDITAR PROYECTO ====== */
+.project-detail__edit {
+  display: inline-block;
+  margin-top: 0.5rem;
+  color: #0066ff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.project-detail__edit:hover {
+  text-decoration: underline;
+}
+
+/* ====== DIVISOR ====== */
+.project-detail__divider {
+  margin: 1rem 0;
+  border: none;
+  border-top: 1px solid #ddd;
+}
+
+/* ====== ID ====== */
+.project-detail__id {
+  font-size: 1rem;
+  color: #333;
+}
+
+/* ====== CHAT ====== */
+.project-detail__chat {
+  margin-top: 1rem;
+  background: white;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+/* ====== BOTÓN VOLVER ====== */
+.project-detail__back {
+  margin-top: 1.5rem;
+  display: inline-block;
+  color: #555;
+  text-decoration: none;
+}
+
+.project-detail__back:hover {
+  text-decoration: underline;
+}
+
+/* ====== ESTADOS ====== */
+.project-detail__loading {
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.project-detail__error {
+  color: #d60000;
+  background: #ffe5e5;
+  padding: 0.8rem;
+  border-radius: 8px;
+  text-align: center;
+}

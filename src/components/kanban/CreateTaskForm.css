@@ -1,0 +1,38 @@
+.task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.task-form__input,
+.task-form__textarea {
+  font-family: inherit;
+  font-size: 0.85rem;
+  padding: 0.4rem 0.55rem;
+  border-radius: 4px;
+  border: 1px solid #d0d5dd;
+  background: transparent;
+  color: inherit;
+}
+
+.task-form__input:focus,
+.task-form__textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.task-form__textarea {
+  resize: vertical;
+  min-height: 70px;
+}
+
+.task-form__button {
+  height: 32px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  border-radius: 4px;
+  border: 1px solid #2563eb;
+  background: #2563eb;
+  color: #fff;
+  cursor: pointer;
+}
